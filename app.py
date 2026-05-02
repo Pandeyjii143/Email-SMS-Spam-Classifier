@@ -9,6 +9,7 @@ import os
 
 nltk.download('punkt')
 nltk.download('stopwords')
+nltk.download(...)
 
 ps = PorterStemmer()
 stop_words = set(stopwords.words('english'))
