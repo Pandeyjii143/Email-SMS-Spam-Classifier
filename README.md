@@ -44,7 +44,7 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/your-username/email-spam-classifier.git
+git clone https:https://github.com/Pandeyjii143/Email-SMS-Spam-Classifier/
 
 Navigate to the project directory:
 
